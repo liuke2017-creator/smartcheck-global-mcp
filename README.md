@@ -1,5 +1,7 @@
 # SmartCheck Global MCP Server (`smartcheck-global-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liuke2017-creator-smartcheck-global-mcp-91de6c66/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liuke2017-creator-smartcheck-global-mcp-91de6c66)
+
 Zero-dependency, 100% local Python MCP server (JSON-RPC 2.0 over `stdio`) providing **7 deterministic financial, cross-border trade risk, and AI-search utilities** for Claude Desktop, Cursor, Windsurf, and MCP-compatible agents worldwide.
 
 No API keys. No third-party packages. No cloud uploads. Pure Python 3.10+ standard library.
