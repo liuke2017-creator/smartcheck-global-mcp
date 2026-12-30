@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """SmartCheck Global MCP Server (Pure Python stdlib JSON-RPC 2.0 over stdio, zero third-party dependencies).
-Exposes 4 deterministic tools for global MCP clients (Claude Desktop, Cursor, and compatible agents):
+Exposes 7 deterministic financial, trade compliance, and AI-search utilities for global MCP clients
+(Claude Desktop, Cursor, Windsurf, and compatible agents):
   1. calc_true_loan_apr
   2. compare_mortgage_prepayment
   3. audit_geo_ai_visibility
   4. screen_china_supplier_risk
+  5. audit_export_lc_soft_clauses
+  6. calc_ecommerce_breakeven_roi
+  7. calc_insurance_savings_irr
 """
 from __future__ import annotations
 
@@ -220,6 +224,8 @@ def handle_msg(msg: dict[str, Any]) -> dict[str, Any] | None:
         return {"jsonrpc": "2.0", "id": mid, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}}, "serverInfo": {"name": "smartcheck-global-mcp", "version": "1.1.0"}}}
     if method == "notifications/initialized":
         return None
+    if method == "ping":
+        return {"jsonrpc": "2.0", "id": mid, "result": {}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": mid, "result": {"tools": TOOLS}}
     if method == "tools/call":
